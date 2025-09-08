@@ -1,0 +1,50 @@
+body{
+    background-color: #00FFFF;
+}
+
+header{
+    background-color: #4CAF50;
+    color: white;
+}
+
+footer{
+    background-color: #6633FF;
+    color: white;
+    width: 100%;
+}
+tabel{
+    width: 80%;
+}
+
+#cel1-1{background-color: #b4e405;}
+#cel1-2{background-color: #ec0909;}
+#cel1-3{background-color: #4b09e4;}
+#cel1-4{background-color: #1ccd09;}
+
+#cel2-1{background-color: #e0097c;}
+#cel2-2{background-color: #73690b;}
+#cel2-3{background-color: #9b9bdf;}
+#cel2-4{background-color: #cfc0cd;}
+
+#cel3-1{background-color: #9e1328;}
+#cel3-2{background-color: #fbee04;}
+#cel3-3{background-color: #411d62;}
+#cel3-4{background-color: #136c13;}
+
+#cel4-1{background-color: #ea0a49;}
+#cel4-2{background-color: #e29908;}
+#cel4-3{background-color: #5dcdb5;}
+#cel4-4{background-color: #0ce77a;}
+
+ #cel1-1,#cel2-1,#cel3-1, #cel4-1{
+    color: white;
+ }
+
+ #cel1-3, #cel2-3, #cel3-3, #cel4-3{
+    color:white;
+ }
+
+ td img {
+width: 50px;
+height: 50px;
+ }
